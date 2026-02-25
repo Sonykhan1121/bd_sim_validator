@@ -1,3 +1,6 @@
 ## 1.0.5
 
-* Added example folder
+
+* Validate BD phone numbers
+* Detect GP, Robi, Banglalink, Teletalk, Airtel
+* Format to local and international style
